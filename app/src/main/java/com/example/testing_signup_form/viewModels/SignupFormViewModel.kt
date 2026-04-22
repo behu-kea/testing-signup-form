@@ -64,8 +64,6 @@ class SignupFormViewModel : ViewModel() {
             )
         )
 
-        // Intentional weakness: does not clear old fields after signup
-        // Intentional weakness: does not prevent duplicate emails
         errorMessage = ""
         return true
     }
